@@ -26,11 +26,11 @@ Domains include life management, travel, requirements, project collaboration, UI
 
 ## Public data snapshot
 
-The public page reflects a data snapshot from **2026-12-08**, with 162 “available” Skills. Only entries marked “available” in the central registry are counted; archived, undistributed, and non-user-level entries are excluded. Translations and their English originals are listed separately. Community contributions and entries with unverified sources are labeled “Community / Unverified.”
+The public page reflects a data snapshot from **2026-12-11**, with 163 “available” Skills. Only entries marked “available” in the central registry are counted; archived, undistributed, and non-user-level entries are excluded. Translations and their English originals are listed separately. Community contributions and entries with unverified sources are labeled “Community / Unverified.”
 
 | Source | Count | Description |
 | --- | ---: | --- |
-| Self-built | 131 | Original skills and practical experience captured for reuse |
+| Self-built | 132 | Original skills and practical experience captured for reuse |
 | Official upstream | 17 | Skills from official product or project repositories |
 | Community / Unverified | 14 | Community contributions or entries whose source has not been confirmed |
 
