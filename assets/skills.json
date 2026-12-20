@@ -1,6 +1,6 @@
 {
   "source": "中央 Skill 登记档案 + 当前个人技能库（已安装清单）",
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-21",
   "skills": [
     {
       "id": 78,
@@ -998,8 +998,8 @@
       "domain": "AI Agent 与 Skill 治理",
       "source": "自建 · 中央仓库",
       "kind": "self",
-      "version": "1.3.9",
-      "updated": "2026-12-18",
+      "version": "1.3.10",
+      "updated": "2026-12-20",
       "summary": "003 体系管家的执行版：默认治理为 SDD Lite V1.5，维护母版四文档/模板/检查器/迁移机制/模板初始化，跑 67 项测试与模板检查；维护中央优化清单与体系反馈上收；ORCA 母版仅历史资料库。触发词「你是体系管家」「体系自查」。",
       "catalog": "中央仓库"
     },
@@ -1515,8 +1515,8 @@
       "domain": "测试与质量保障",
       "source": "自建 · 中央仓库",
       "kind": "self",
-      "version": "1.1.0",
-      "updated": "2026-12-08",
+      "version": "1.2.0",
+      "updated": "2026-12-20",
       "summary": "发版收尾对账门禁：产物、版本台账、VERSION.md 三源对齐才给「发版完成」回执，缺项输出固定三行回执。",
       "catalog": "中央仓库"
     },
@@ -1881,6 +1881,83 @@
       "updated": "2026-12-18",
       "summary": "服务接入登记与反查双模式：说「服务接入登记」写一行（必填 6 列校验、缺项拒写），说「查服务登记」按服务／项目／登录态三路反查并输出表格与证据路径；真源是 026 共享环境登记簿 §六，凭据只写位置不写值",
       "source": "自建 · 中央仓库",
+      "catalog": "中央仓库"
+    },
+    {
+      "id": 176,
+      "name": "node-child-process-guard-local-zh",
+      "domain": "软件开发与项目协作",
+      "source": "自建 · 中央仓库",
+      "kind": "self",
+      "version": "1.0.0",
+      "updated": "2026-11-02",
+      "summary": "Node/JavaScript 服务里 spawn 子进程的护栏清单：解析可执行文件绝对路径、必挂 error 事件、超时与取消、并发上限、日志句柄与退出竞态",
+      "catalog": "中央仓库"
+    },
+    {
+      "id": 177,
+      "name": "android-capacitor-release-guard-local-zh",
+      "domain": "数字设备与空间管理",
+      "source": "自建 · 中央仓库",
+      "kind": "self",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "summary": "Capacitor 安卓 APK 发版/打包前的强制前置门禁：核对 release/QA 身份、label、versionCode、签名、安全区与敏感串，输出固定回执",
+      "catalog": "中央仓库"
+    },
+    {
+      "id": 178,
+      "name": "personal-data-access-local-zh",
+      "domain": "软件开发与项目协作",
+      "source": "自建 · 中央仓库",
+      "kind": "self",
+      "version": "1.0.0",
+      "updated": "2026-12-20",
+      "summary": "个人数据接入操作入口：给项目判 L1–L4 级别、把选级与三条硬要求落成可复核 AC、按五类证据留痕并做红名单自查",
+      "catalog": "中央仓库"
+    },
+    {
+      "id": 179,
+      "name": "feature-dod-gate-local-zh",
+      "domain": "软件开发与项目协作",
+      "source": "自建 · 中央仓库",
+      "kind": "self",
+      "version": "1.0.0",
+      "updated": "2026-12-15",
+      "summary": "功能交付前的三问门禁：哪个用户能点的入口触发、点了看见什么变化、失败时提示什么，并核查「标了 PASS 但没真跑过」的项",
+      "catalog": "中央仓库"
+    },
+    {
+      "id": 180,
+      "name": "camera-manual-color-proof-local-zh",
+      "domain": "数字设备与空间管理",
+      "source": "自建 · 中央仓库",
+      "kind": "self",
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "summary": "相机手动色彩（白平衡/色温/增益）从参数到成片像素的可证伪验收：跑取证矩阵并输出强制回执",
+      "catalog": "中央仓库"
+    },
+    {
+      "id": 181,
+      "name": "rn-slider-drag-stability-local-zh",
+      "domain": "UI 与视觉设计",
+      "source": "自建 · 中央仓库",
+      "kind": "self",
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "summary": "React Native 自绘滑杆拖动稳定性门禁：防左跳右跳、数值乱蹦、拖到尽头反了，固定自查清单与强制回执",
+      "catalog": "中央仓库"
+    },
+    {
+      "id": 182,
+      "name": "android-voice-selftest-local-zh",
+      "domain": "测试与质量保障",
+      "source": "自建 · 中央仓库",
+      "kind": "self",
+      "version": "1.0.0",
+      "updated": "2026-11-11",
+      "summary": "安卓语音功能无真人时的自测与归因：链路/UI/真人三层表定死各层能证明什么，只有真人层写 PASS",
       "catalog": "中央仓库"
     }
   ]
